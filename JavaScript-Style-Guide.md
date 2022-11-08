@@ -20,6 +20,14 @@ SPACE_URL=
 
 Please only include the relevant fields.
 
+To read the `.env` file from your application, add the following line at the very top of the main file:
+
+```js
+require("dotenv").config();
+```
+
+This requires the [dotenv](https://www.npmjs.com/package/dotenv) package (`npm i dotenv`).
+
 ## Automated formatting
 
 To ensure a consistent look and the absence of errors, it is often advised to run
