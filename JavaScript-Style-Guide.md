@@ -34,5 +34,5 @@ To ensure a consistent look and the absence of errors, it is often advised to ru
 an automated formatter. We support "prettier": you can use it as a [VS Code plugin](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode), or from the command line, like this:
 
 ```bash
-npx prettier --write path/to/my/guide.mdx
+npx prettier --write path/to/my/demo
 ```
